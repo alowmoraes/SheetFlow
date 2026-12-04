@@ -1,0 +1,6 @@
+{
+  "name": "SheetFlow — Plugin Revit 2025+ (PDF & DWG)",
+  "description": "Plugin e painel de controle para Revit 2025+ focado em exportação em lote de folhas e vistas para PDF e DWG, com renomeação automática, gestão de filas e código-fonte C#/.NET 8 completo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
